@@ -1,0 +1,6 @@
+{
+  "name": "SMART CBT PRO",
+  "description": "Platform Computer Based Test (CBT) berbasis AI dengan sistem anti-kecurangan untuk sekolah dan madrasah.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
